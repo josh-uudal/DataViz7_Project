@@ -1,0 +1,37 @@
+# Raw contracts extract — ~119 MB across two formats, shared via Google Drive
+# instead of the repo. See README. Everything else in data/raw/ is small and
+# IS committed, so the pipeline is inspectable without the big file.
+data/raw/dpwh_transparency_data.csv
+data/raw/dpwh_transparency_data.parquet
+
+# Shapefile archive (git-lfs in its home repo; download from the web interface)
+data/raw/*.shp.zip
+data/raw/*.shp
+data/raw/*.dbf
+data/raw/*.shx
+data/raw/*.prj
+
+# Scratch. Anything prefixed with _ is a throwaway probe, never an input.
+scripts/_*
+**/scratch/
+*.tmp
+
+# Tableau
+*.hyper
+*.tde
+*.twbr
+Book*.twb
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

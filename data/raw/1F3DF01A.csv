@@ -1,0 +1,145 @@
+"Table 1a. Annual Per Capita Poverty Threshold and Poverty Incidence Among Families with Measures of Precision"
+
+"Geolocation";"Poverty Incidence among Families (%) 2018";"Poverty Incidence among Families (%) 2021";"Poverty Incidence among Families (%) 2023"
+"PHILIPPINES r1, 1/, 2/, 3/";12.1;13.2;10.9
+"..National Capital Region (NCR) 1/, 2/, a/";1.4;2.2;1.1
+"....1st District";..;..;..
+"......City of Manila a/, b/, c/";1.9;1.1;1.6
+"....2nd District";..;..;..
+"......City of Mandaluyong a/, b/, c/";0.9;0.4;0.3
+"......City of Marikina 2/, a/, b/, c/";1.5;1.6;0.7
+"......City of Pasig a/, b/, c/";1.8;2.2;2.1
+"......Quezon City 2/, a/, b/, c/";1.5;1.8;0.7
+"......City of San Juan *, **, a/";0.4;-;-
+"....3rd District";..;..;..
+"......City of Caloocan 2/, a/, b/, c/";3.1;4.2;1.9
+"......City of Malabon 1/, 2/, a/, b/, c/";1.2;2.9;1.5
+"......City of Navotas a/, b/, c/";2.4;3.1;2.5
+"......City of Valenzuela 1/, a/, b/, c/";0.5;1.5;0.7
+"....4th District";..;..;..
+"......City of Las Piñas 1/, 2/, a/, b/, c/";1.0;2.5;0.7
+"......City of Makati 1/, a/, b/, c/";0.2;0.8;0.6
+"......City of Muntinlupa 1/, 2/, 3/, a/, b/, c/";0.8;1.7;0.1
+"......City of Parañaque 1/, 2/, a/, b/, c/";0.5;2.5;0.6
+"......Pasay City 2/, 3/, a/, b/, c/";1.5;2.3;0.5
+"......Pateros 2/, a/, b/, c/";1.8;2.9;0.8
+"......City of Taguig 1/, 2/, 3/, a/, b/, c/";0.5;4.5;2.0
+"..Cordillera Administrative Region (CAR) 1/, 2/, 3/";8.6;6.9;4.4
+"....Abra 2/, 3/, c/";14.7;15.8;9.4
+"....Apayao 1/, 3/, a/, b/, c/";16.0;4.7;4.0
+"....Benguet (w/o the City of Baguio) a/, b/, c/";6.6;6.2;4.2
+"....City of Baguio 3/, a/, b/, c/";1.5;1.0;0.5
+"....Ifugao 1/, 3/, a/, b/, c/";9.9;6.0;4.6
+"....Kalinga 1/, 2/, 3/, a/, b/, c/";9.2;5.6;2.6
+"....Mt. Province 2/, 3/, a/, b/, c/";17.1;15.3;10.5
+"..Region I (Ilocos Region) 1/, 2/";7.0;11.0;8.4
+"....Ilocos Norte 2/, 3/, a/, b/, c/";3.1;1.7;0.3
+"....Ilocos Sur 1/, 2/, a/, b/, c/";5.5;11.5;5.2
+"....La Union 1/, 3/, a/, b/, c/";2.9;6.6;6.3
+"....Pangasinan 1/, a/, c/";9.3;13.9;11.4
+"..Region II (Cagayan Valley) 2/, 3/";12.5;11.7;7.2
+"....Batanes 1/, 3/, a/, b/, c/";6.5;2.6;3.3
+"....Cagayan 1/, 3/, b/, c/";12.5;7.3;5.7
+"....Isabela 2/, 3/, a/, c/";13.2;15.9;8.4
+"....Nueva Vizcaya 2/, 3/, a/, b/, c/";11.6;10.8;7.3
+"....Quirino 1/, a/, b/, c/";8.9;6.2;6.7
+"..Region III (Central Luzon) 1/, 2/";5.2;8.3;5.7
+"....Aurora 1/, 2/, a/, b/, c/";11.8;16.5;11.0
+"....Bataan 1/, a/, b/, c/";5.8;9.0;6.6
+"....Bulacan 1/, 3/, a/, b/, c/";3.5;8.3;6.0
+"....Nueva Ecija 1/, a/, b/, c/";6.6;10.0;6.9
+"....Pampanga (w/o the City of Angeles) 2/, a/, b/, c/";2.3;3.3;1.2
+"....City of Angeles 2/, 3/, a/, b/, c/";1.1;1.5;0.3
+"....Tarlac a/, c/";7.7;8.1;6.7
+"....Zambales (w/o the City of Olongapo) 1/, 2/, a/, c/";13.7;21.4;13.3
+"....City of Olongapo 1/, 3/, a/, b/, c/";3.6;7.6;7.5
+"..Region IV-A (CALABARZON) 1/, 2/";5.1;7.2;5.3
+"....Batangas 1/, 3/, a/, b/, c/";8.6;4.3;4.9
+"....Cavite 1/, 2/, a/, b/, c/";3.7;7.1;4.3
+"....Laguna 1/, 3/, a/, b/, c/";2.7;6.9;5.4
+"....Quezon (w/o the City of Lucena) 1/, 2/, a/, b/, c/";10.2;17.7;7.5
+"....City of Lucena 1/, 2/, a/, b/, c/";3.1;6.4;2.9
+"....Rizal 3/, a/, b/, c/";3.3;4.3;5.6
+"..MIMAROPA Region 1/, 3/";10.5;15.0;16.3
+"....Marinduque 1/, 2/, a/, c/";10.0;15.6;8.5
+"....Occidental Mindoro 1/, a/, c/";16.1;23.0;20.6
+"....Oriental Mindoro 1/, 3/, a/, b/, c/";7.3;12.8;14.1
+"....Palawan (w/o the City of Puerto Princesa) 2/, 3/, a/, b/, c/";10.0;10.9;19.6
+"....City of Puerto Princesa a/, b/, c/";2.7;4.8;4.1
+"....Romblon 1/, 2/";19.7;31.0;23.0
+"..Region V (Bicol Region)";20.0;21.9;20.3
+"....Albay b/";15.0;15.4;18.1
+"....Camarines Norte 1/, 3/";22.4;16.6;17.7
+"....Camarines Sur 1/, 2/";21.0;29.8;22.4
+"....Catanduanes 2/, 3/";14.4;16.8;23.5
+"....Masbate 1/, 2/, 3/, c/";25.8;20.2;12.9
+"....Sorsogon 2/, 3/";19.6;21.7;28.4
+"..Region VI (Western Visayas) r2, 2/";10.1;12.1;9.8
+"....Aklan 1/, 2/, 3/, a/, b/, c/";8.8;13.9;3.1
+"....Antique 1/, a/, c/";12.9;18.2;13.8
+"....Capiz 2/, 3/, a/, b/, c/";4.1;6.1;9.8
+"....Guimaras 2/, a/, b/, c/";6.8;7.3;3.8
+"....Iloilo (w/o the City of Iloilo) b/";14.1;14.5;12.7
+"....City of Iloilo a/, b/, c/";2.3;3.3;2.3
+"..Negros Island Region (NIR) 2/, 3/";15.8;18.2;22.6
+"....Negros Occidental (w/o the City of Bacolod) 2/, 3/, a/";17.1;19.3;25.7
+"....City of Bacolod 2/, 3/, a/, b/, c/";3.3;3.4;6.2
+"....Negros Oriental 3/";19.4;23.6;25.1
+"....Siquijor 1/, 3/, a/, b/, c/";7.2;2.2;3.5
+"..Region VII (Central Visayas) r2, 1/, 2/";12.2;22.0;12.3
+"....Bohol 2/, c/";15.5;19.1;14.8
+"....Cebu (w/o the Cities of Cebu  Lapu-Lapu and Mandaue) 1/, 2/, a/";15.3;30.3;15.5
+"....City of Cebu 1/, 2/, a/, b/, c/";5.0;9.8;5.3
+"....City of Lapu-Lapu (Opon) 1/, 2/, a/, b/, c/";4.6;10.8;5.6
+"....City of Mandaue 1/, 2/, a/, b/, c/";4.2;10.4;4.7
+"..Region VIII (Eastern Visayas) 3/";23.9;22.2;20.3
+"....Biliran 1/, 2/, 3/, c/";13.7;19.9;8.5
+"....Eastern Samar 1/, 3/";40.9;29.4;24.7
+"....Leyte (w/o the City of Tacloban)";23.6;22.0;21.7
+"....City of Tacloban 1/, 3/, a/, b/, c/";5.3;10.7;10.6
+"....Northern Samar 1/, 3/";27.6;19.3;21.8
+"....Southern Leyte 2/, 3/, c/";17.3;16.0;7.1
+"....Samar";22.2;27.0;24.9
+"..Region IX (Zamboanga Peninsula)";25.4;23.4;24.2
+"....Zamboanga del Norte";36.9;40.8;37.7
+"....Zamboanga del Sur (w/o the City of Zamboanga) 2/";27.8;22.8;32.2
+"....City of Zamboanga 1/, 2/, a/, b/, c/";6.5;3.3;7.1
+"....Zamboanga Sibugay 2/, 3/";27.1;26.0;17.8
+"....Isabela City 1/, 3/, b/, c/";41.6;12.7;10.0
+"..Region X (Northern Mindanao)";17.3;19.2;18.4
+"....Bukidnon";22.3;22.8;20.2
+"....Camiguin 2/, 3/, b/, c/";17.9;14.7;9.4
+"....Lanao del Norte (w/o the City of Iligan) 1/, 3/";23.0;33.0;32.4
+"....City of Iligan a/, b/, c/";11.9;11.8;11.8
+"....Misamis Occidental b/";19.5;18.3;22.6
+"....Misamis Oriental (w/o the City of Cagayan de Oro)";16.0;18.2;16.3
+"....City of Cagayan De Oro a/, b/, c/";6.1;6.8;6.8
+"..Region XI (Davao Region) 1/, 3/";13.9;11.9;11.3
+"....Davao del Norte a/, b/, c/";10.3;7.3;7.3
+"....Davao del Sur (w/o the City of Davao) a/, c/";13.1;13.0;10.1
+"....City of Davao a/, b/, c/";6.2;5.1;8.8
+"....Davao Oriental 1/, 2/";27.7;21.8;29.1
+"....Davao de Oro 2/, 3/, c/";18.6;17.7;7.1
+"....Davao Occidental 2/, 3/, c/";31.9;34.5;19.8
+"..Region XII (SOCCSKSARGEN) 2/, 3/, 4/";21.6;20.9;17.0
+"....Cotabato a/, c/";23.6;23.6;18.0
+"....Sarangani 2/, 3/, c/";36.1;33.5;23.1
+"....South Cotabato (w/o the City of Gen. Santos) a/, b/, c/";15.9;14.6;13.0
+"....City of General Santos (Dadiangas) 2/, 3/, a/, b/, c/";10.4;9.9;5.5
+"....Sultan Kudarat b/, c/";24.3;23.8;26.4
+"..Region XIII (Caraga) 2/, 3/";24.1;25.9;14.9
+"....Agusan del Norte (w/o the City of Butuan) 2/, c/";21.5;24.4;17.2
+"....City of Butuan 1/, 2/, 3/, a/, c/";16.4;22.6;12.2
+"....Agusan del Sur 2/, 3/";30.6;33.4;23.4
+"....Surigao del Norte 1/, 2/, 3/, b/, c/";27.7;21.2;6.8
+"....Surigao del Sur 2/, 3/, c/";19.2;24.0;10.3
+"....Dinagat Islands a/, b/";26.5;26.1;23.1
+"..Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) r1, 1/, 2/, 3/, 5/";52.6;28.0;23.5
+"....Basilan 1/, 2/, 3/";66.3;42.5;33.7
+"....Lanao del Sur 1/, 2/, 3/, b/, c/";64.2;7.4;12.1
+"....Maguindanao 1/, 3/";40.6;29.8;30.4
+"......Maguindanao del Norte";..;..;28.4
+"......Maguindanao del Sur";..;..;32.1
+"....Sulu r1, 1/, 2/, 3/, c/";75.3;41.5;13.0
+"....Tawi-tawi 1/, 3/, b/";15.1;28.1;32.3
+"....Cotabato City";35.2;31.3;33.3

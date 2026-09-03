@@ -1,0 +1,54 @@
+province,adm2_psgc,adm2_en,note
+Metro Manila 1st DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+Metro Manila 2nd DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+Metro Manila 3rd DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+North Manila DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+South Manila DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+Quezon City 1st DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+Quezon City 2nd DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+Las Piñas-Muntinlupa DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+Malabon-Navotas DEO,1300000000,National Capital Region,NCR treated as single unit; no province-level equivalent
+National Capital Region,1300000000,National Capital Region,NCR region-level office; NCR has no constituent provinces so no double-counting
+Upper Kalinga DEO,1403200000,Kalinga,many-to-one; directional prefix not caught by suffix regex
+Lower Kalinga DEO,1403200000,Kalinga,many-to-one; directional prefix not caught by suffix regex
+Mindoro Occidental DEO,1705100000,Occidental Mindoro,name variant; word order reversed vs PSGC
+Mindoro Oriental DEO,1705200000,Oriental Mindoro,name variant; word order reversed vs PSGC
+Southern Mindoro DEO,1705200000,Oriental Mindoro,name variant; verified from contract descriptions (Bongabong/Bansud/Pinamalayan/Mansalay/Bulalacao all Oriental Mindoro)
+Davao City DEO,1102400000,Davao del Sur,HUC folded into surrounding province; HUC dominates merged unit
+Davao City 2nd DEO,1102400000,Davao del Sur,HUC folded into surrounding province; HUC dominates merged unit
+Davao City 3rd DEO,1102400000,Davao del Sur,HUC folded into surrounding province; HUC dominates merged unit
+Cebu City DEO,0702200000,Cebu,HUC folded into surrounding province
+Bacolod City DEO,0604500000,Negros Occidental,HUC folded into surrounding province
+Iloilo City DEO,0603000000,Iloilo,HUC folded into surrounding province
+Zamboanga City 1st DEO,0907300000,Zamboanga del Sur,HUC folded into surrounding province; HUC dominates merged unit
+Zamboanga City 2nd DEO,0907300000,Zamboanga del Sur,HUC folded into surrounding province; HUC dominates merged unit
+Cagayan de Oro City 1st DEO,1004300000,Misamis Oriental,HUC folded into surrounding province; HUC dominates merged unit
+Cagayan de Oro City 2nd DEO,1004300000,Misamis Oriental,HUC folded into surrounding province; HUC dominates merged unit
+Baguio City DEO,1401100000,Benguet,HUC folded into surrounding province; HUC dominates merged unit
+Butuan City DEO,1600200000,Agusan del Norte,HUC folded into surrounding province; HUC dominates merged unit
+Tacloban City DEO,0803700000,Leyte,HUC folded into surrounding province
+Iligan City DEO,1003500000,Lanao del Norte,HUC folded into surrounding province
+Isabela City DEO,1900700000,Basilan,HUC-equivalent city folded into surrounding province; city is administratively BARMM
+Cotabato City DEO,1908700000,Maguindanao del Norte,enclave city folded into the province enclosing it; city is administratively BARMM not Region XII (confirmed 2026-09-03)
+Region I,,,region-level office; constituent provinces coded separately
+Region II,,,region-level office; constituent provinces coded separately
+Region III,,,region-level office; constituent provinces coded separately
+Region IV-A,,,region-level office; constituent provinces coded separately
+Region IV-B,,,region-level office; constituent provinces coded separately
+Region V,,,region-level office; constituent provinces coded separately
+Region VI,,,region-level office; constituent provinces coded separately
+Region VII,,,region-level office; constituent provinces coded separately
+Region VIII,,,region-level office; constituent provinces coded separately
+Region IX,,,region-level office; constituent provinces coded separately
+Region X,,,region-level office; constituent provinces coded separately
+Region XI,,,region-level office; constituent provinces coded separately
+Region XII,,,region-level office; constituent provinces coded separately
+Region XIII,,,region-level office; constituent provinces coded separately
+Cordillera Administrative Region,,,region-level office; constituent provinces coded separately
+Negros Island Region,,,region-level office; constituent provinces coded separately
+Bureau of Construction,,,national office; no geographic assignment possible
+Bridges Management Cluster,,,national office; no geographic assignment possible
+Flood Control Management Cluster,,,national office; no geographic assignment possible
+Buildings and Special Projects Management Cluster,,,national office; no geographic assignment possible
+Roads Management Cluster I (Bilateral),,,national office; no geographic assignment possible
+Roads Management Cluster II (Multilateral),,,national office; no geographic assignment possible

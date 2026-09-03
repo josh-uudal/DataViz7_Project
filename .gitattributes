@@ -1,0 +1,9 @@
+# The PSA exports are cp1252 with CRLF and semicolon delimiters, and the DPWH
+# export is UTF-8. Byte-exact round-tripping matters here: the parsers key on
+# encoding and line endings, so keep git out of the newline business.
+*.csv -text
+*.tfl -text
+*.parquet binary
+
+*.py text eol=lf
+*.md text eol=lf
