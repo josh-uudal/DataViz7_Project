@@ -6,44 +6,6 @@ greatest need, or away from them, and has that pattern changed over time?
 Undergraduate data visualization course project. Poverty incidence (PSA) is the
 need indicator; ~248,000 DPWH contracts 2016–2025 are the spine.
 
-## Layout
-
-Set your folder up to look exactly like this. Two files are **not in the repo**
-and two do not exist yet — both marked below.
-
-```
-datavis_project/
-├── README.md
-├── .gitignore
-├── .gitattributes                         keeps git out of CSV line endings (load-bearing)
-│
-├── data/
-│   ├── raw/                               source downloads. NEVER edit these.
-│   │   ├── dpwh_transparency_data.parquet    24 MB   ← Drive, not in repo
-│   │   ├── dpwh_transparency_data.csv        92 MB   ← Drive, not in repo
-│   │   ├── PH_Adm2_ProvDists.csv             88 rows, PSGC codes + province names
-│   │   ├── PH_Adm2_ProvDists.shp.zip         ← NOT YET DOWNLOADED, see below
-│   │   ├── 1F3DF01A.csv                      PSA Table 1a, poverty incidence
-│   │   └── 1F3DF05A.csv                      PSA Table 5a, magnitude of poor families
-│   │
-│   ├── reference/                         hand-built. NOT regenerable.
-│   │   └── deo_manual_crosswalk.csv          53 rows, each with a `note` saying why
-│   │
-│   └── processed/                         script output. Safe to delete.
-│       ├── deo_psgc_crosswalk.csv            220 DEO strings -> PSGC  (build_crosswalk.py)
-│       ├── deo_psgc_crosswalk_prep.csv       the Tableau Prep version of the same thing
-│       ├── poverty_by_province.csv           82 units x 3 years      (build_poverty.py)
-│       └── psa_name_crosswalk.csv            142 rows, Prep's input for Flow C
-│
-├── scripts/
-│   ├── build_crosswalk.py                 Flow A
-│   ├── build_poverty.py                   Flow C
-│   └── verify_prep_output.py              diffs Prep output against Python output
-│
-└── flows/
-    └── FlowA.tfl                          Tableau Prep version of Flow A
-```
-
 Three rules that the folder names are trying to enforce:
 
 1. **`data/raw/` is read-only.** Clean into new files; never edit a source in
@@ -57,10 +19,8 @@ Three rules that the folder names are trying to enforce:
 
 ### Still to download
 
-`data/raw/PH_Adm2_ProvDists.shp.zip` — the province geometry, needed for the
-point-in-polygon join. Get it from the **web interface** of
-[altcoder/philippines-psgc-shapefiles](https://github.com/altcoder/philippines-psgc-shapefiles);
-do **not** `git clone` that repo, it uses git-lfs and pulls over 3 GB.
+`data/raw/PH_Adm2_ProvDists.shp.zip` — I did not download this for now because I don't think
+we need it for now
 
 ## Rebuild
 
@@ -71,6 +31,38 @@ python scripts/verify_prep_output.py   # Prep output vs Python output; prints MA
 ```
 
 Requires `pandas` and `pyarrow`.
+
+## Joining money to need
+
+Two more scripts turn the pieces above into one analysis table. Run in order:
+
+1. `python scripts/build_dpwh.py`
+   - reads the contracts CSV + `deo_psgc_crosswalk.csv`
+   - checks every DEO string has a province code
+   - keeps only infraYear `2018 / 2021 / 2023` (the years PSA has poverty for)
+   - sums budget and contract count per province per year
+   - writes `data/processed/contracts_by_province.csv`
+
+2. `python scripts/build_analysis.py`
+   - joins `contracts_by_province.csv` to `poverty_by_province.csv` on province code + year
+   - adds `value_per_poor_family` (pesos committed / poor family)
+   - writes `data/processed/money_vs_need.csv` — one row per province per year, the file the charts sit on
+
+### What the final table leaves out
+
+- **Contracts with no province.** Some contracts belong to national offices
+  (Bureau of Construction, the Management Clusters) or region-wide offices
+  ("Region I"), not to a single province. They can't be placed on the map, so
+  the rollup drops them: ~9% of contracts, ~32% of the pesos. Meaning, the province map
+  only covers about two-thirds of the money unfortunately.
+
+- **BARMM provinces.** Lanao del Sur, Maguindanao, Sulu, and Tawi-Tawi get their
+  roads from the Bangsamoro regional government, not national DPWH, so they have
+  almost no contracts in this data. They have poverty numbers but no money
+  numbers, so the join drops them. They're among the poorest provinces, so the
+  analysis really covers "DPWH-funded provinces only". Not sure what we can do here
+
+Let me know your thoughts on this
 
 ## Getting the contracts file
 
