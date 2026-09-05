@@ -1,221 +1,221 @@
-﻿adm2_psgc,province,adm2_en,note,contracts,value
-0401000000,Batangas 3rd DEO,Batangas,,1797,24721112154.22
-1705200000,Mindoro Oriental DEO,Oriental Mindoro,name variant; word order reversed vs PSGC,1534,23725443342.26
-0907200000,Zamboanga del Norte 2nd DEO,Zamboanga del Norte,,800,9988664608.59999
-0305400000,Pampanga 1st DEO,Pampanga,,2656,42598944894.13
-0405800000,Rizal 2nd DEO,Rizal,,987,20831582333.04
-0803700000,Tacloban City DEO,Leyte,HUC folded into surrounding province,756,15560074852.05
-1204700000,Cotabato 3rd DEO,Cotabato,,443,7365430589.64
-1003500000,Lanao del Norte 1st DEO,Lanao del Norte,,1035,18304810029.79
-0907200000,Zamboanga del Norte 1st DEO,Zamboanga del Norte,,835,12553855351.55
-0600600000,Antique DEO,Antique,,1371,22105985947.98
-0403400000,Laguna 2nd DEO,Laguna,,1474,36584701120.19
-0803700000,Leyte 2nd DEO,Leyte,,1028,15931271173.81
-0501700000,Camarines Sur 2nd DEO,Camarines Sur,,706,21825015091.07
-1300000000,Metro Manila 1st DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,3673,85686242549
-0405600000,Quezon 2nd DEO,Quezon,,1268,32624889370.34
-0706100000,Siquijor DEO,Siquijor,,742,10640257827.41
-0504100000,Masbate 3rd DEO,Masbate,,681,11289988405.24
-1206500000,Sultan Kudarat 2nd DEO,Sultan Kudarat,,1161,12594356503.62
-1206300000,South Cotabato 2nd DEO,South Cotabato,,1325,15686761565.44
-0506200000,Sorsogon 2nd DEO,Sorsogon,,851,27927668351.7
-0701200000,Bohol 1st DEO,Bohol,,1395,19182230589.22
-0803700000,Leyte 4th DEO,Leyte,,1263,27624191471
-1102400000,Davao del Sur DEO,Davao del Sur,,1300,25751207504.93
-,Region X,,region-level office; constituent provinces coded separately,3305,252538435537.29
-1300000000,National Capital Region,National Capital Region,NCR region-level office; NCR has no constituent provinces so no double-counting,522,52545706196.84
-0804800000,Northern Samar 2nd DEO,Northern Samar,,746,17090422454.55
-0301400000,Bulacan 3rd DEO,Bulacan,,226,12093235186.16
-1900700000,Isabela City DEO,Basilan,HUC-equivalent city folded into surrounding province; city is administratively BARMM,488,6762386646.68
-0103300000,La Union 2nd DEO,La Union,,1061,20456268829.47
-1206300000,South Cotabato 1st DEO,South Cotabato,,1369,18599236104.27
-,Region XI,,region-level office; constituent provinces coded separately,1697,188007052450.78
-0806400000,Southern Leyte 1st DEO,Southern Leyte,,1171,27193654423.2
-1402700000,Ifugao 2nd DEO,Ifugao,,475,6479723356.05
-0402100000,Cavite 2nd DEO,Cavite,,778,17316619202.71
-0603000000,Iloilo City DEO,Iloilo,HUC folded into surrounding province,982,13111561323.12
-,Roads Management Cluster II (Multilateral),,national office; no geographic assignment possible,27,24154342926.76
-1001300000,Bukidnon 1st DEO,Bukidnon,,1177,21199127276.42
-0501700000,Camarines Sur 4th DEO,Camarines Sur,,1118,20625500755.59
-0607900000,Guimaras DEO,Guimaras,,853,12357867902.92
-0305400000,Pampanga 2nd DEO,Pampanga,,1168,20865609578.64
-0201500000,Cagayan 1st DEO,Cagayan,,1238,17749283507.64
-0307100000,Zambales 1st DEO,Zambales,,1234,38915630161.52
-1300000000,Metro Manila 3rd DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,2506,57833965462.2099
-0504100000,Masbate 2nd DEO,Masbate,,813,15359195847.12
-0701200000,Bohol 2nd DEO,Bohol,,1334,15790326431.11
-0401000000,Batangas 4th DEO,Batangas,,3356,53711001027.14
-1300000000,North Manila DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,1764,57446225400.28
-1004300000,Cagayan de Oro City 1st DEO,Misamis Oriental,HUC folded into surrounding province; HUC dominates merged unit,658,11392095409.38
-1108200000,Davao de Oro 2nd DEO,Davao de Oro,,328,13931381414.05
-0702200000,Cebu 5th DEO,Cebu,,1000,13988482550.67
-1004300000,Misamis Oriental 1st DEO,Misamis Oriental,,1233,23091415395.04
-1003500000,Iligan City DEO,Lanao del Norte,HUC folded into surrounding province,184,3057356714.19
-0301400000,Bulacan 1st DEO,Bulacan,,3573,99871096298.94
-0500500000,Albay 1st DEO,Albay,,628,29549295697.11
-0704600000,Negros Oriental 3rd DEO,Negros Oriental,,1036,19718205758.09
-0603000000,Iloilo 2nd DEO,Iloilo,,1753,26906090549.56
-1102400000,Davao City 3rd DEO,Davao del Sur,HUC folded into surrounding province; HUC dominates merged unit,55,1859916751.42
-0500500000,Albay 2nd DEO,Albay,,1973,67578784279.41
-1004200000,Misamis Occidental 2nd DEO,Misamis Occidental,,1127,28312398242.56
-,Region VIII,,region-level office; constituent provinces coded separately,1423,128269044987.67
-0502000000,Catanduanes DEO,Catanduanes,,1001,15284416026.31
-1606700000,Surigao del Norte 1st DEO,Surigao del Norte,,871,19946527243.9
-0105500000,Pangasinan 3rd DEO,Pangasinan,,2527,37022243072.17
-0704600000,Negros Oriental 2nd DEO,Negros Oriental,,1188,21980472730.74
-0907200000,Zamboanga del Norte 3rd DEO,Zamboanga del Norte,,732,10152420058.56
-1102500000,Davao Oriental 1st DEO,Davao Oriental,,1191,26956980432.98
-,Region IX,,region-level office; constituent provinces coded separately,1526,109580382943.14
-0205700000,Quirino DEO,Quirino,,1241,13974807231.03
-0504100000,Masbate 1st DEO,Masbate,,455,9283961526.47
-,Negros Island Region,,region-level office; constituent provinces coded separately,26,2121308096.64
-,Bureau of Construction,,national office; no geographic assignment possible,8,1288737079.04
-0402100000,Cavite 1st DEO,Cavite,,1966,54193574047.4801
-1606800000,Surigao del Sur 2nd DEO,Surigao del Sur,,824,17681154183.78
-1705100000,Mindoro Occidental DEO,Occidental Mindoro,name variant; word order reversed vs PSGC,1206,25482462470.27
-0907200000,Zamboanga del Norte 4th DEO,Zamboanga del Norte,,133,3384607672.35
-,Region IV-A,,region-level office; constituent provinces coded separately,1435,112485330847.28
-0907300000,Zamboanga City 2nd DEO,Zamboanga del Sur,HUC folded into surrounding province; HUC dominates merged unit,1036,15207835218.4
-0300800000,Bataan 2nd DEO,Bataan,,853,20475231019.6
-1705300000,Palawan 1st DEO,Palawan,,1225,15872389608.01
-,Region XII,,region-level office; constituent provinces coded separately,1438,91630012583.9901
-0604500000,Negros Occidental 1st DEO,Negros Occidental,,1911,31531653361.73
-0603000000,Iloilo 4th DEO,Iloilo,,877,14586831806.83
-,Roads Management Cluster I (Bilateral),,national office; no geographic assignment possible,54,56504597870.56
-1404400000,Mountain Province 1st DEO,Mountain Province,,906,10088986223.52
-0604500000,Negros Occidental 2nd DEO,Negros Occidental,,1012,16033772376.01
-1402700000,Ifugao 1st DEO,Ifugao,,501,5515223761.47
-0907300000,Zamboanga del Sur 1st DEO,Zamboanga del Sur,,973,15187386870.7
-1300000000,Malabon-Navotas DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,975,23591467746.83
-1606800000,Surigao del Sur 1st DEO,Surigao del Sur,,1018,19166495901.29
-0102900000,Ilocos Sur 1st DEO,Ilocos Sur,,943,11112121247.76
-0203100000,Isabela 4th DEO,Isabela,,1774,35965057987.93
-0201500000,Cagayan 2nd DEO,Cagayan,,1639,24746699084.88
-1001300000,Bukidnon 3rd DEO,Bukidnon,,1026,15710810478.27
-0304900000,Nueva Ecija 2nd DEO,Nueva Ecija,,1605,31379384707.13
-0702200000,Cebu 2nd DEO,Cebu,,1231,16214298146.27
-0500500000,Albay 3rd DEO,Albay,,1019,22817660149.6
-1004300000,Cagayan de Oro City 2nd DEO,Misamis Oriental,HUC folded into surrounding province; HUC dominates merged unit,601,9276672227.7
-0200900000,Batanes DEO,Batanes,,573,6906312297.71
-1600200000,Agusan del Norte DEO,Agusan del Norte,,688,14114866320.3
-0405800000,Rizal 1st DEO,Rizal,,1551,27855142323.31
-0203100000,Isabela 2nd DEO,Isabela,,1160,17233343450.86
-1606700000,Surigao del Norte 2nd DEO,Surigao del Norte,,1195,25811102209.25
-0604500000,Negros Occidental 3rd DEO,Negros Occidental,,985,13354877328.75
-1102300000,Davao del Norte DEO,Davao del Norte,,1659,24628836885.57
-1408100000,Apayao 2nd DEO,Apayao,,700,16197560586.99
-,Region VI,,region-level office; constituent provinces coded separately,1202,84232199281.9299
-0102800000,Ilocos Norte 2nd DEO,Ilocos Norte,,1291,16310260218.91
-0305400000,Pampanga 3rd DEO,Pampanga,,1102,26934255986.15
-1003500000,Lanao del Norte 2nd DEO,Lanao del Norte,,936,14423748835.43
-0405600000,Quezon 1st DEO,Quezon,,1524,31510745958.41
-1404400000,Mountain Province 2nd DEO,Mountain Province,,337,6899003927.69
-1705300000,Palawan 3rd DEO,Palawan,,774,10859659094.34
-1300000000,South Manila DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,1357,29274586250.97
-,Region III,,region-level office; constituent provinces coded separately,1236,93404828090.24
-,Region II,,region-level office; constituent provinces coded separately,750,60459285188.22
-0604500000,Bacolod City DEO,Negros Occidental,HUC folded into surrounding province,1083,15595081981.02
-1300000000,Quezon City 2nd DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,1334,30140599034.32
-,Bridges Management Cluster,,national office; no geographic assignment possible,10,3187784181.62
-0205000000,Nueva Vizcaya DEO,Nueva Vizcaya,,859,21060111221.27
-1001300000,Bukidnon 2nd DEO,Bukidnon,,1543,22487524279.19
-0907300000,Zamboanga City 1st DEO,Zamboanga del Sur,HUC folded into surrounding province; HUC dominates merged unit,13,406618053.42
-1600200000,Butuan City DEO,Agusan del Norte,HUC folded into surrounding province; HUC dominates merged unit,1031,16264255219.42
-0105500000,Pangasinan 1st DEO,Pangasinan,,1562,21391511044.3
-0601900000,Capiz 2nd DEO,Capiz,,1002,14345148239.21
-0300800000,Bataan 1st DEO,Bataan,,860,14735966833.42
-0405600000,Quezon 3rd DEO,Quezon,,1221,33794883024.03
-0702200000,Cebu 7th DEO,Cebu,,738,41593847152.04
-1401100000,Benguet 2nd DEO,Benguet,,747,12604124981.61
-0405600000,Quezon 4th DEO,Quezon,,1796,31218785701.91
-0704600000,Negros Oriental 1st DEO,Negros Oriental,,994,13266879201.44
-1704000000,Marinduque DEO,Marinduque,,1104,22316834049.1
-0702200000,Cebu 3rd DEO,Cebu,,963,17400331208.03
-0907300000,Zamboanga del Sur 2nd DEO,Zamboanga del Sur,,1022,10744588144.67
-1403200000,Lower Kalinga DEO,Kalinga,many-to-one; directional prefix not caught by suffix regex,1098,17941613332.14
-1108600000,Davao Occidental DEO,Davao Occidental,,1207,24778574978.1
-0804800000,Northern Samar 1st DEO,Northern Samar,,1006,13619651755.74
-0501700000,Camarines Sur 1st DEO,Camarines Sur,,827,15529663175.19
-0102800000,Ilocos Norte 1st DEO,Ilocos Norte,,3363,42062457760.82
-1206500000,Sultan Kudarat 1st DEO,Sultan Kudarat,,704,12666029514.24
-0702200000,Cebu City DEO,Cebu,HUC folded into surrounding province,1414,20835099096.55
-0908300000,Zamboanga Sibugay 1st DEO,Zamboanga Sibugay,,844,14254924778.4
-0402100000,Cavite 3rd DEO,Cavite,,778,33122625501.54
-1102300000,Davao del Norte 2nd DEO,Davao del Norte,,117,2931742050.36
-0603000000,Iloilo 3rd DEO,Iloilo,,1314,15940964737.07
-0306900000,Tarlac DEO,Tarlac,,2370,78081176517.9501
-1600300000,Agusan del Sur 2nd DEO,Agusan del Sur,,737,12826142811.74
-0203100000,Isabela 3rd DEO,Isabela,,1546,30468397334.74
-1403200000,Upper Kalinga DEO,Kalinga,many-to-one; directional prefix not caught by suffix regex,645,11912995441
-0203100000,Isabela 1st DEO,Isabela,,1297,20169991853.13
-0803700000,Leyte 5th DEO,Leyte,,1017,17075399714.63
-1204700000,Cotabato 2nd DEO,Cotabato,,1314,22382556234.75
-1001800000,Camiguin DEO,Camiguin,,693,10935255399.21
-1300000000,Quezon City 1st DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,2214,49240984166.96
-1400100000,Abra DEO,Abra,,1754,68815259826.8399
-0403400000,Laguna 1st DEO,Laguna,,869,18269190603.57
-,Buildings and Special Projects Management Cluster,,national office; no geographic assignment possible,11,15711635726.65
-0604500000,Negros Occidental 5th DEO,Negros Occidental,,70,1500869296.89
-0306900000,Tarlac 2nd DEO,Tarlac,,1148,36367577120.16
-0105500000,Pangasinan 4th DEO,Pangasinan,,1102,15398065166.44
-1705200000,Southern Mindoro DEO,Oriental Mindoro,name variant; verified from contract descriptions (Bongabong/Bansud/Pinamalayan/Mansalay/Bulalacao all Oriental Mindoro),1180,15761974490.57
-0806000000,Samar 2nd DEO,Samar,,730,17412469704.61
-0102900000,Ilocos Sur 2nd DEO,Ilocos Sur,,1133,17084738088.05
-0501700000,Camarines Sur 5th DEO,Camarines Sur,,908,21402527426.74
-0304900000,Nueva Ecija 1st DEO,Nueva Ecija,,2505,37770614936.86
-,Region V,,region-level office; constituent provinces coded separately,1923,156857887125.71
-1102400000,Davao City DEO,Davao del Sur,HUC folded into surrounding province; HUC dominates merged unit,2159,52329268333.22
-1300000000,Las Piñas-Muntinlupa DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,1276,25523431379.34
-1300000000,Metro Manila 2nd DEO,National Capital Region,NCR treated as single unit; no province-level equivalent,1285,26915855802.43
-0802600000,Eastern Samar DEO,Eastern Samar,,1690,23194186913.3
-0401000000,Batangas 1st DEO,Batangas,,1679,24726455557.98
-0601900000,Capiz 1st DEO,Capiz,,769,11347319891.67
-0702200000,Cebu 1st DEO,Cebu,,1290,26244442372.13
-0701200000,Bohol 3rd DEO,Bohol,,1663,25728157892.93
-0908300000,Zamboanga Sibugay 2nd DEO,Zamboanga Sibugay,,893,11467155307.85
-1001300000,Bukidnon 4th DEO,Bukidnon,,64,1004957948.81
-0702200000,Cebu 4th DEO,Cebu,,1060,16050782544.01
-0807800000,Biliran DEO,Biliran,,1261,19652218956.09
-,Region IV-B,,region-level office; constituent provinces coded separately,1370,175208467847.65
-1401100000,Benguet 1st DEO,Benguet,,835,15620337037.46
-0603000000,Iloilo 6th DEO,Iloilo,,153,2662535652.04
-0103300000,La Union 1st DEO,La Union,,827,11515090030.37
-1102400000,Davao City 2nd DEO,Davao del Sur,HUC folded into surrounding province; HUC dominates merged unit,1238,22622332894.73
-1600300000,Agusan del Sur 1st DEO,Agusan del Sur,,667,11548675069.83
-1608500000,Dinagat Islands DEO,Dinagat Islands,,831,9749252310.77
-,Region VII,,region-level office; constituent provinces coded separately,682,62727408899.72
-1004300000,Misamis Oriental 2nd DEO,Misamis Oriental,,1142,19979907821.73
-0604500000,Negros Occidental 4th DEO,Negros Occidental,,886,12357618300.68
-0506200000,Sorsogon DEO,Sorsogon,,938,44635378644.79
-0501700000,Camarines Sur 3rd DEO,Camarines Sur,,812,10713401154.66
-1108200000,Davao de Oro 1st DEO,Davao de Oro,,2281,36161003936.23
-1705900000,Romblon DEO,Romblon,,1377,42226231261.85
-0105500000,Pangasinan 2nd DEO,Pangasinan,,1793,19082796463.43
-0702200000,Cebu 6th DEO,Cebu,,1113,25933712135.7
-0401000000,Batangas 2nd DEO,Batangas,,1590,35731117628.86
-0803700000,Leyte 3rd DEO,Leyte,,1018,13882359100.49
-,Region XIII,,region-level office; constituent provinces coded separately,1391,155911566102.82
-0806000000,Samar 1st DEO,Samar,,1150,28272583543.58
-0806400000,Southern Leyte 2nd DEO,Southern Leyte,,103,1141807687.84
-,Region I,,region-level office; constituent provinces coded separately,2285,137250629403.92
-0600400000,Aklan DEO,Aklan,,1631,22217836270.65
-0307700000,Aurora DEO,Aurora,,1499,27299910396.91
-1705300000,Palawan 2nd DEO,Palawan,,1228,16679237638.43
-1208000000,Sarangani DEO,Sarangani,,1048,18900914955.67
-1102500000,Davao Oriental 2nd DEO,Davao Oriental,,979,22188103918.68
-0803700000,Leyte 1st DEO,Leyte,,1145,23700663227.99
-0501600000,Camarines Norte DEO,Camarines Norte,,1743,29901823717.75
-1004200000,Misamis Occidental 1st DEO,Misamis Occidental,,882,12398956556.74
-0301400000,Bulacan 2nd DEO,Bulacan,,2453,62431123133.0699
-1401100000,Baguio City DEO,Benguet,HUC folded into surrounding province; HUC dominates merged unit,876,11023249195.5
-,Flood Control Management Cluster,,national office; no geographic assignment possible,187,45292772780.97
-0300800000,Bataan 3rd DEO,Bataan,,108,3974057677.81
-1408100000,Apayao 1st DEO,Apayao,,418,7491767056.18
-,Cordillera Administrative Region,,region-level office; constituent provinces coded separately,630,67901710083.76
-0307100000,Zambales 2nd DEO,Zambales,,811,20896248482.12
-1204700000,Cotabato 1st DEO,Cotabato,,1072,16046265383.57
-0205000000,Nueva Vizcaya 2nd DEO,Nueva Vizcaya,,683,12770890299.09
-1908700000,Cotabato City DEO,Maguindanao del Norte,enclave city folded into the province enclosing it; city is administratively BARMM not Region XII (confirmed 2026-09-03),500,7579064616.63
-0201500000,Cagayan 3rd DEO,Cagayan,,1423,21690043753.45
-0603000000,Iloilo 1st DEO,Iloilo,,1131,18201305733.85
-0403400000,Laguna 3rd DEO,Laguna,,1055,19015904531.92
+﻿contracts,note,adm2_en,adm2_psgc,province,value
+853,,Guimaras,0607900000,Guimaras DEO,12357867902.92
+522,NCR region-level office; NCR has no constituent provinces so no double-counting,National Capital Region,1300000000,National Capital Region,52545706196.84
+455,,Masbate,0504100000,Masbate 1st DEO,9283961526.47
+153,,Iloilo,0603000000,Iloilo 6th DEO,2662535652.04
+876,HUC folded into surrounding province; HUC dominates merged unit,Benguet,1401100000,Baguio City DEO,11023249195.5
+1142,,Misamis Oriental,1004300000,Misamis Oriental 2nd DEO,19979907821.73
+1423,region-level office; constituent provinces coded separately,,,Region VIII,128269044987.67
+943,,Ilocos Sur,0102900000,Ilocos Sur 1st DEO,11112121247.76
+1241,,Quirino,0205700000,Quirino DEO,13974807231.03
+1911,,Negros Occidental,0604500000,Negros Occidental 1st DEO,31531653361.73
+103,,Southern Leyte,0806400000,Southern Leyte 2nd DEO,1141807687.84
+827,,Camarines Sur,0501700000,Camarines Sur 1st DEO,15529663175.19
+1180,name variant; verified from contract descriptions (Bongabong/Bansud/Pinamalayan/Mansalay/Bulalacao all Oriental Mindoro),Oriental Mindoro,1705200000,Southern Mindoro DEO,15761974490.57
+3573,,Bulacan,0301400000,Bulacan 1st DEO,99871096298.94
+658,HUC folded into surrounding province; HUC dominates merged unit,Misamis Oriental,1004300000,Cagayan de Oro City 1st DEO,11392095409.38
+869,,Laguna,0403400000,Laguna 1st DEO,18269190603.57
+738,,Cebu,0702200000,Cebu 7th DEO,41593847152.04
+418,,Apayao,1408100000,Apayao 1st DEO,7491767056.18
+328,,Davao de Oro,1108200000,Davao de Oro 2nd DEO,13931381414.05
+1221,,Quezon,0405600000,Quezon 3rd DEO,33794883024.03
+1022,,Zamboanga del Sur,0907300000,Zamboanga del Sur 2nd DEO,10744588144.67
+1036,HUC folded into surrounding province; HUC dominates merged unit,Zamboanga del Sur,0907300000,Zamboanga City 2nd DEO,15207835218.4
+1377,,Romblon,1705900000,Romblon DEO,42226231261.85
+908,,Camarines Sur,0501700000,Camarines Sur 5th DEO,21402527426.74
+1285,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,Metro Manila 2nd DEO,26915855802.43
+1177,,Bukidnon,1001300000,Bukidnon 1st DEO,21199127276.42
+2506,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,Metro Manila 3rd DEO,57833965462.21
+2285,region-level office; constituent provinces coded separately,,,Region I,137250629403.92
+1659,,Davao del Norte,1102300000,Davao del Norte DEO,24628836885.57
+1150,,Samar,0806000000,Samar 1st DEO,28272583543.58
+1118,,Camarines Sur,0501700000,Camarines Sur 4th DEO,20625500755.59
+64,,Bukidnon,1001300000,Bukidnon 4th DEO,1004957948.81
+1793,,Pangasinan,0105500000,Pangasinan 2nd DEO,19082796463.43
+3305,region-level office; constituent provinces coded separately,,,Region X,252538435537.29
+1019,,Albay,0500500000,Albay 3rd DEO,22817660149.6
+1690,,Eastern Samar,0802600000,Eastern Samar DEO,23194186913.3
+853,,Bataan,0300800000,Bataan 2nd DEO,20475231019.6
+1017,,Leyte,0803700000,Leyte 5th DEO,17075399714.63
+1145,,Leyte,0803700000,Leyte 1st DEO,23700663227.99
+501,,Ifugao,1402700000,Ifugao 1st DEO,5515223761.47
+500,enclave city folded into the province enclosing it; city is administratively BARMM not Region XII (confirmed 2026-09-03),Maguindanao del Norte,1908700000,Cotabato City DEO,7579064616.63
+8,national office; no geographic assignment possible,,,Bureau of Construction,1288737079.04
+1764,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,North Manila DEO,57446225400.28
+1012,,Negros Occidental,0604500000,Negros Occidental 2nd DEO,16033772376.01
+778,,Cavite,0402100000,Cavite 3rd DEO,33122625501.54
+1371,,Antique,0600600000,Antique DEO,22105985947.98
+1261,,Biliran,0807800000,Biliran DEO,19652218956.09
+1031,HUC folded into surrounding province; HUC dominates merged unit,Agusan del Norte,1600200000,Butuan City DEO,16264255219.42
+1191,,Davao Oriental,1102500000,Davao Oriental 1st DEO,26956980432.98
+859,,Nueva Vizcaya,0205000000,Nueva Vizcaya DEO,21060111221.27
+1083,HUC folded into surrounding province,Negros Occidental,0604500000,Bacolod City DEO,15595081981.02
+1268,,Quezon,0405600000,Quezon 2nd DEO,32624889370.34
+774,,Palawan,1705300000,Palawan 3rd DEO,10859659094.34
+835,,Zamboanga del Norte,0907200000,Zamboanga del Norte 1st DEO,12553855351.55
+1369,,South Cotabato,1206300000,South Cotabato 1st DEO,18599236104.27
+1231,,Cebu,0702200000,Cebu 2nd DEO,16214298146.27
+1206,name variant; word order reversed vs PSGC,Occidental Mindoro,1705100000,Mindoro Occidental DEO,25482462470.27
+1098,many-to-one; directional prefix not caught by suffix regex,Kalinga,1403200000,Lower Kalinga DEO,17941613332.14
+2527,,Pangasinan,0105500000,Pangasinan 3rd DEO,37022243072.17
+1102,,Pampanga,0305400000,Pampanga 3rd DEO,26934255986.15
+1697,region-level office; constituent provinces coded separately,,,Region XI,188007052450.78
+1562,,Pangasinan,0105500000,Pangasinan 1st DEO,21391511044.3
+1127,,Misamis Occidental,1004200000,Misamis Occidental 2nd DEO,28312398242.56
+982,HUC folded into surrounding province,Iloilo,0603000000,Iloilo City DEO,13111561323.12
+26,region-level office; constituent provinces coded separately,,,Negros Island Region,2121308096.64
+1534,name variant; word order reversed vs PSGC,Oriental Mindoro,1705200000,Mindoro Oriental DEO,23725443342.26
+667,,Agusan del Sur,1600300000,Agusan del Sur 1st DEO,11548675069.83
+117,,Davao del Norte,1102300000,Davao del Norte 2nd DEO,2931742050.36
+1133,,Ilocos Sur,0102900000,Ilocos Sur 2nd DEO,17084738088.05
+1679,,Batangas,0401000000,Batangas 1st DEO,24726455557.98
+860,,Bataan,0300800000,Bataan 1st DEO,14735966833.42
+488,HUC-equivalent city folded into surrounding province; city is administratively BARMM,Basilan,1900700000,Isabela City DEO,6762386646.68
+10,national office; no geographic assignment possible,,,Bridges Management Cluster,3187784181.62
+3673,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,Metro Manila 1st DEO,85686242549.0001
+2370,,Tarlac,0306900000,Tarlac DEO,78081176517.9501
+1663,,Bohol,0701200000,Bohol 3rd DEO,25728157892.93
+1055,,Laguna,0403400000,Laguna 3rd DEO,19015904531.92
+906,,Mountain Province,1404400000,Mountain Province 1st DEO,10088986223.52
+827,,La Union,0103300000,La Union 1st DEO,11515090030.37
+1161,,Sultan Kudarat,1206500000,Sultan Kudarat 2nd DEO,12594356503.62
+2214,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,Quezon City 1st DEO,49240984166.96
+628,,Albay,0500500000,Albay 1st DEO,29549295697.11
+1104,,Marinduque,1704000000,Marinduque DEO,22316834049.1
+963,,Cebu,0702200000,Cebu 3rd DEO,17400331208.03
+1131,,Iloilo,0603000000,Iloilo 1st DEO,18201305733.85
+851,,Sorsogon,0506200000,Sorsogon 2nd DEO,27927668351.7
+27,national office; no geographic assignment possible,,,Roads Management Cluster II (Multilateral),24154342926.76
+1357,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,South Manila DEO,29274586250.97
+1499,,Aurora,0307700000,Aurora DEO,27299910396.91
+1923,region-level office; constituent provinces coded separately,,,Region V,156857887125.71
+886,,Negros Occidental,0604500000,Negros Occidental 4th DEO,12357618300.68
+1590,,Batangas,0401000000,Batangas 2nd DEO,35731117628.86
+1546,,Isabela,0203100000,Isabela 3rd DEO,30468397334.74
+54,national office; no geographic assignment possible,,,Roads Management Cluster I (Bilateral),56504597870.56
+1297,,Isabela,0203100000,Isabela 1st DEO,20169991853.13
+1188,,Negros Oriental,0704600000,Negros Oriental 2nd DEO,21980472730.74
+13,HUC folded into surrounding province; HUC dominates merged unit,Zamboanga del Sur,0907300000,Zamboanga City 1st DEO,406618053.42
+688,,Agusan del Norte,1600200000,Agusan del Norte DEO,14114866320.3
+700,,Apayao,1408100000,Apayao 2nd DEO,16197560586.99
+1238,HUC folded into surrounding province; HUC dominates merged unit,Davao del Sur,1102400000,Davao City 2nd DEO,22622332894.73
+2656,,Pampanga,0305400000,Pampanga 1st DEO,42598944894.13
+108,,Bataan,0300800000,Bataan 3rd DEO,3974057677.81
+55,HUC folded into surrounding province; HUC dominates merged unit,Davao del Sur,1102400000,Davao City 3rd DEO,1859916751.42
+1291,,Ilocos Norte,0102800000,Ilocos Norte 2nd DEO,16310260218.91
+1006,,Northern Samar,0804800000,Northern Samar 1st DEO,13619651755.74
+1414,HUC folded into surrounding province,Cebu,0702200000,Cebu City DEO,20835099096.55
+1370,region-level office; constituent provinces coded separately,,,Region IV-B,175208467847.65
+1276,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,Las Piñas-Muntinlupa DEO,25523431379.34
+1543,,Bukidnon,1001300000,Bukidnon 2nd DEO,22487524279.19
+737,,Agusan del Sur,1600300000,Agusan del Sur 2nd DEO,12826142811.74
+630,region-level office; constituent provinces coded separately,,,Cordillera Administrative Region,67901710083.76
+1474,,Laguna,0403400000,Laguna 2nd DEO,36584701120.19
+2281,,Davao de Oro,1108200000,Davao de Oro 1st DEO,36161003936.23
+1797,,Batangas,0401000000,Batangas 3rd DEO,24721112154.22
+1966,,Cavite,0402100000,Cavite 1st DEO,54193574047.48
+681,,Masbate,0504100000,Masbate 3rd DEO,11289988405.24
+893,,Zamboanga Sibugay,0908300000,Zamboanga Sibugay 2nd DEO,11467155307.85
+1743,,Camarines Norte,0501600000,Camarines Norte DEO,29901823717.75
+1195,,Surigao del Norte,1606700000,Surigao del Norte 2nd DEO,25811102209.25
+443,,Cotabato,1204700000,Cotabato 3rd DEO,7365430589.64
+1754,,Abra,1400100000,Abra DEO,68815259826.8399
+831,,Dinagat Islands,1608500000,Dinagat Islands DEO,9749252310.76999
+706,,Camarines Sur,0501700000,Camarines Sur 2nd DEO,21825015091.07
+704,,Sultan Kudarat,1206500000,Sultan Kudarat 1st DEO,12666029514.24
+835,,Benguet,1401100000,Benguet 1st DEO,15620337037.46
+1238,,Cagayan,0201500000,Cagayan 1st DEO,17749283507.64
+813,,Masbate,0504100000,Masbate 2nd DEO,15359195847.12
+812,,Camarines Sur,0501700000,Camarines Sur 3rd DEO,10713401154.66
+2159,HUC folded into surrounding province; HUC dominates merged unit,Davao del Sur,1102400000,Davao City DEO,52329268333.22
+871,,Surigao del Norte,1606700000,Surigao del Norte 1st DEO,19946527243.9
+732,,Zamboanga del Norte,0907200000,Zamboanga del Norte 3rd DEO,10152420058.56
+1631,,Aklan,0600400000,Aklan DEO,22217836270.65
+1639,,Cagayan,0201500000,Cagayan 2nd DEO,24746699084.88
+987,,Rizal,0405800000,Rizal 2nd DEO,20831582333.04
+1233,,Misamis Oriental,1004300000,Misamis Oriental 1st DEO,23091415395.04
+1263,,Leyte,0803700000,Leyte 4th DEO,27624191471
+1168,,Pampanga,0305400000,Pampanga 2nd DEO,20865609578.64
+2453,,Bulacan,0301400000,Bulacan 2nd DEO,62431123133.07
+1753,,Iloilo,0603000000,Iloilo 2nd DEO,26906090549.56
+1395,,Bohol,0701200000,Bohol 1st DEO,19182230589.22
+70,,Negros Occidental,0604500000,Negros Occidental 5th DEO,1500869296.89
+750,region-level office; constituent provinces coded separately,,,Region II,60459285188.22
+1072,,Cotabato,1204700000,Cotabato 1st DEO,16046265383.57
+746,,Northern Samar,0804800000,Northern Samar 2nd DEO,17090422454.55
+1796,,Quezon,0405600000,Quezon 4th DEO,31218785701.91
+682,region-level office; constituent provinces coded separately,,,Region VII,62727408899.72
+11,national office; no geographic assignment possible,,,Buildings and Special Projects Management Cluster,15711635726.65
+693,,Camiguin,1001800000,Camiguin DEO,10935255399.21
+973,,Zamboanga del Sur,0907300000,Zamboanga del Sur 1st DEO,15187386870.7
+877,,Iloilo,0603000000,Iloilo 4th DEO,14586831806.83
+1334,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,Quezon City 2nd DEO,30140599034.32
+747,,Benguet,1401100000,Benguet 2nd DEO,12604124981.61
+645,many-to-one; directional prefix not caught by suffix regex,Kalinga,1403200000,Upper Kalinga DEO,11912995441
+1438,region-level office; constituent provinces coded separately,,,Region XII,91630012583.99
+1035,,Lanao del Norte,1003500000,Lanao del Norte 1st DEO,18304810029.79
+1036,,Negros Oriental,0704600000,Negros Oriental 3rd DEO,19718205758.09
+1002,,Capiz,0601900000,Capiz 2nd DEO,14345148239.21
+1236,region-level office; constituent provinces coded separately,,,Region III,93404828090.24
+730,,Samar,0806000000,Samar 2nd DEO,17412469704.61
+1314,,Iloilo,0603000000,Iloilo 3rd DEO,15940964737.07
+1000,,Cebu,0702200000,Cebu 5th DEO,13988482550.67
+1202,region-level office; constituent provinces coded separately,,,Region VI,84232199281.93
+601,HUC folded into surrounding province; HUC dominates merged unit,Misamis Oriental,1004300000,Cagayan de Oro City 2nd DEO,9276672227.7
+800,,Zamboanga del Norte,0907200000,Zamboanga del Norte 2nd DEO,9988664608.59999
+994,,Negros Oriental,0704600000,Negros Oriental 1st DEO,13266879201.44
+844,,Zamboanga Sibugay,0908300000,Zamboanga Sibugay 1st DEO,14254924778.4
+1290,,Cebu,0702200000,Cebu 1st DEO,26244442372.13
+882,,Misamis Occidental,1004200000,Misamis Occidental 1st DEO,12398956556.74
+475,,Ifugao,1402700000,Ifugao 2nd DEO,6479723356.05
+1325,,South Cotabato,1206300000,South Cotabato 2nd DEO,15686761565.44
+985,,Negros Occidental,0604500000,Negros Occidental 3rd DEO,13354877328.75
+1605,,Nueva Ecija,0304900000,Nueva Ecija 2nd DEO,31379384707.13
+769,,Capiz,0601900000,Capiz 1st DEO,11347319891.67
+1551,,Rizal,0405800000,Rizal 1st DEO,27855142323.31
+1060,,Cebu,0702200000,Cebu 4th DEO,16050782544.01
+824,,Surigao del Sur,1606800000,Surigao del Sur 2nd DEO,17681154183.78
+1391,region-level office; constituent provinces coded separately,,,Region XIII,155911566102.82
+811,,Zambales,0307100000,Zambales 2nd DEO,20896248482.12
+184,HUC folded into surrounding province,Lanao del Norte,1003500000,Iligan City DEO,3057356714.19
+1028,,Leyte,0803700000,Leyte 2nd DEO,15931271173.81
+187,national office; no geographic assignment possible,,,Flood Control Management Cluster,45292772780.97
+1228,,Palawan,1705300000,Palawan 2nd DEO,16679237638.43
+1026,,Bukidnon,1001300000,Bukidnon 3rd DEO,15710810478.27
+1048,,Sarangani,1208000000,Sarangani DEO,18900914955.67
+1526,region-level office; constituent provinces coded separately,,,Region IX,109580382943.14
+1148,,Tarlac,0306900000,Tarlac 2nd DEO,36367577120.16
+1171,,Southern Leyte,0806400000,Southern Leyte 1st DEO,27193654423.2
+1207,,Davao Occidental,1108600000,Davao Occidental DEO,24778574978.1
+979,,Davao Oriental,1102500000,Davao Oriental 2nd DEO,22188103918.68
+1102,,Pangasinan,0105500000,Pangasinan 4th DEO,15398065166.44
+778,,Cavite,0402100000,Cavite 2nd DEO,17316619202.71
+3356,,Batangas,0401000000,Batangas 4th DEO,53711001027.14
+756,HUC folded into surrounding province,Leyte,0803700000,Tacloban City DEO,15560074852.05
+938,,Sorsogon,0506200000,Sorsogon DEO,44635378644.79
+1001,,Catanduanes,0502000000,Catanduanes DEO,15284416026.31
+1234,,Zambales,0307100000,Zambales 1st DEO,38915630161.52
+1334,,Bohol,0701200000,Bohol 2nd DEO,15790326431.11
+1061,,La Union,0103300000,La Union 2nd DEO,20456268829.47
+1018,,Leyte,0803700000,Leyte 3rd DEO,13882359100.49
+1423,,Cagayan,0201500000,Cagayan 3rd DEO,21690043753.45
+975,NCR treated as single unit; no province-level equivalent,National Capital Region,1300000000,Malabon-Navotas DEO,23591467746.83
+2505,,Nueva Ecija,0304900000,Nueva Ecija 1st DEO,37770614936.86
+683,,Nueva Vizcaya,0205000000,Nueva Vizcaya 2nd DEO,12770890299.09
+1314,,Cotabato,1204700000,Cotabato 2nd DEO,22382556234.75
+742,,Siquijor,0706100000,Siquijor DEO,10640257827.41
+936,,Lanao del Norte,1003500000,Lanao del Norte 2nd DEO,14423748835.43
+1225,,Palawan,1705300000,Palawan 1st DEO,15872389608.01
+337,,Mountain Province,1404400000,Mountain Province 2nd DEO,6899003927.69
+3363,,Ilocos Norte,0102800000,Ilocos Norte 1st DEO,42062457760.82
+1973,,Albay,0500500000,Albay 2nd DEO,67578784279.41
+1300,,Davao del Sur,1102400000,Davao del Sur DEO,25751207504.93
+573,,Batanes,0200900000,Batanes DEO,6906312297.71
+226,,Bulacan,0301400000,Bulacan 3rd DEO,12093235186.16
+1774,,Isabela,0203100000,Isabela 4th DEO,35965057987.93
+1113,,Cebu,0702200000,Cebu 6th DEO,25933712135.7
+1524,,Quezon,0405600000,Quezon 1st DEO,31510745958.41
+1018,,Surigao del Sur,1606800000,Surigao del Sur 1st DEO,19166495901.29
+133,,Zamboanga del Norte,0907200000,Zamboanga del Norte 4th DEO,3384607672.35
+1435,region-level office; constituent provinces coded separately,,,Region IV-A,112485330847.28
+1160,,Isabela,0203100000,Isabela 2nd DEO,17233343450.86

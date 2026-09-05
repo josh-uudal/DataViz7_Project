@@ -195,7 +195,7 @@ print("wrote", OUT)
 # reproduce this file with a plain join and an aggregate — no regex, no
 # dot-depth parsing, no dependence on row order (which Prep does not preserve).
 cw = []
-for raw, d, clean in zip(inc.raw, inc.depth, inc.name):
+for raw, raw5, d, clean in zip(inc.raw, mag.raw, inc.depth, inc.name):
     par = parent.get(clean)
     if d < 4:
         role, why = "excluded", "region or national total; would double count"
@@ -211,10 +211,17 @@ for raw, d, clean in zip(inc.raw, inc.depth, inc.name):
         role = "province"
         why = "province remainder, HUC excluded by PSA" if WITHOUT.match(clean) else ""
     code, label = resolve(par) if par else ("", "")
-    cw.append(dict(geolocation=raw, depth=d, role=role, parent=par or "",
-                   adm2_psgc=code or "", adm2_en=label or "", note=why))
+    cw.append(dict(geolocation=raw, geolocation_5a=raw5, depth=d, role=role,
+                   parent=par or "", adm2_psgc=code or "", adm2_en=label or "",
+                   note=why))
 cw = pd.DataFrame(cw)
 assert cw.geolocation.is_unique, "Geolocation must be a usable join key"
+# Table 5a spells 65 of the 142 rows differently from 1a -- NCR cities sit at
+# four dots there instead of six, and the footnote markers differ. The Python
+# gets away with it by relying on row alignment; Prep cannot, because it does
+# not preserve row order. So carry BOTH verbatim keys and let Prep do two
+# plain joins instead of re-implementing the footnote regex on its side.
+assert cw.geolocation_5a.is_unique, "Table 5a Geolocation must be a usable join key"
 assert cw[cw.role != "excluded"].adm2_psgc.ne("").all()
 cw.to_csv(NAME_CW, index=False, encoding="utf-8")
 print(f"wrote {NAME_CW}  ({cw.role.value_counts().to_dict()})")

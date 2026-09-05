@@ -1,0 +1,9 @@
+kind,key,value,adm2_psgc,note
+exclude,Maguindanao del Norte,,,PSA nests this under a populated Maguindanao row and fills it for 2023 only; it is a sub-breakdown of a total already counted and would double count
+exclude,Maguindanao del Sur,,,PSA nests this under a populated Maguindanao row and fills it for 2023 only; it is a sub-breakdown of a total already counted and would double count
+name_fix,Mt. Province,Mountain Province,,PSA abbreviates; the PSGC shapefile spells it out
+name_fix,Tawi-tawi,Tawi-Tawi,,PSA lowercases the second element; the PSGC shapefile capitalises it
+huc_parent,Isabela City,Basilan,,HUC-equivalent city PSA lists at province level with no parent (w/o) row; folded the same way its DEO was
+huc_parent,Cotabato City,Maguindanao,,HUC-equivalent city PSA lists at province level with no parent (w/o) row; folded the same way its DEO was
+unit_code,NCR,National Capital Region,1300000000,NCR has no province-level equivalent; its 17 city rows fold into one unit
+unit_code,Maguindanao,Maguindanao,1908700000,PSA reports Maguindanao undivided for all three years while the shapefile carries the 2022 split; DPWH does not split it either so the analysis unit is the merged province

@@ -33,11 +33,11 @@ datavis_project/
 │       ├── deo_psgc_crosswalk.csv            220 DEO strings -> PSGC  (build_crosswalk.py)
 │       ├── deo_psgc_crosswalk_prep.csv       the Tableau Prep version of the same thing
 │       ├── poverty_by_province.csv           82 units x 3 years      (build_poverty.py)
-│       └── psa_name_crosswalk.csv            142 rows, Prep's input for Flow C
+│       └── psa_name_crosswalk.csv            142 rows, Prep's input for Flow B
 │
 ├── scripts/
 │   ├── build_crosswalk.py                 Flow A
-│   ├── build_poverty.py                   Flow C
+│   ├── build_poverty.py                   Flow B
 │   └── verify_prep_output.py              diffs Prep output against Python output
 │
 └── flows/
