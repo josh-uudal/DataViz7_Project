@@ -112,11 +112,24 @@ census, no external population data.
 |---|---|
 | Field separator | **Semicolon** `;` |
 | Text qualifier | Double quote `"` |
-| Character set | **Other → `windows-1252`** |
+| Character set | **windows-1252** — and identical on I1 and I2 |
 | Generate field names automatically | **On** |
 
-- **Character set is not optional.** The file is cp1252. Read as UTF-8,
-  `City of Las Piñas` mangles and silently drops out of every join.
+- **Character set matters, and I1 and I2 must use the SAME one.** Both files are
+  cp1252. Each contains two `0xF1` bytes — the ñ in `City of Las Piñas` and
+  `City of Parañaque`, both NCR cities. M1 joins Table 1a to Table 5a **on the
+  cleaned name**, so if the two inputs are read with different charsets those
+  two names disagree and the rows are silently dropped: NCR loses 2 of its 17
+  source rows and its poverty figures come out wrong, while all 246 output rows
+  and every other province still look perfect.
+- **Prep may not list `windows-1252` under that name.** In this build it appears
+  as **`ibm-5348_P100-1997`** — IBM's CCSID 5348 alias for the same encoding.
+  `ISO-8859-1` is equally correct for these files (the encodings differ only in
+  bytes `0x80`–`0x9F`, and neither table contains one). What is *not* optional
+  is that both inputs agree.
+- **Never leave either input on UTF-8.** A lone `0xF1` is invalid UTF-8, and a
+  mismatch here is the failure mode above.
+
 - **Generate field names automatically** because row 1 is a title, row 2 is
   blank and row 3 is the real header. Prep has no "skip rows" option, so let it
   call the columns `F1…F4` and treat everything as data — the junk rows fall
@@ -605,7 +618,7 @@ The same script verifies Flow A with no arguments.
 | Symptom | Cause |
 |---|---|
 | M1 gives fewer than 142 rows | A1 and A2 cleaning expressions are not identical |
-| One city missing, `Las Piñas` | Character set not `windows-1252` on I1 or I2 |
+| NCR `source_rows` is 15/14/14 instead of 17/16/16 | I1 and I2 use different character sets; `Las Piñas` and `Parañaque` fail the M1 name join |
 | M9 gives 1,053 rows | Missing the `year` condition on the join |
 | Iloilo or Cebu classified `huc` | M5 tests `stem` before `is_without` |
 | NCR `huc_share_of_families` = 1.0 | G2 filtered on something other than `role = 'huc'` |
