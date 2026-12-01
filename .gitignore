@@ -52,3 +52,14 @@ docs/
 # fresh clone unable to build the dashboard. Only the redundant GeoJSON copy
 # is ignored — the shapefile is what Tableau connects to.
 data/processed/provinces_simplified.geojson
+# Large processed outputs: shared via cloud storage, not the repo (2026-12-01).
+# The small processed files already tracked above stay in git.
+data/processed/contract_attributes*.csv
+data/processed/contract_contractor*.csv
+data/processed/contractor_lookup*.csv
+data/processed/contracts_sas*.csv
+data/processed/province_corr_long.csv
+
+
+# Local safety copies of workbooks
+dashboard/*_backup.twb

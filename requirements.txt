@@ -1,0 +1,8 @@
+# Python 3.10+
+pandas>=2.0
+pyarrow>=14
+numpy>=1.26
+geopandas>=0.14     # build_geocoded_contracts.py, simplify_provinces.py (pulls in shapely + pyogrio)
+scipy>=1.11         # make_summary_pdf.py
+matplotlib>=3.8     # make_summary_pdf.py
+reportlab>=4.0      # make_cleaning_pdf.py, make_summary_pdf.py

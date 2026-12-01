@@ -19,6 +19,18 @@ COMPARISONS = {
     "analysis":  ("data/processed/province_year.csv",
                   "data/processed/province_year_prep.csv",
                   ["adm2_psgc", "year"]),
+    # Flow D. 248,220 rows a side, so this one takes a few seconds.
+    "attributes": ("data/processed/contract_attributes.csv",
+                   "data/processed/contract_attributes_prep.csv",
+                   ["contractId"]),
+    "firms":      ("data/processed/contractor_lookup.csv",
+                   "data/processed/contractor_lookup_prep.csv",
+                   ["contractor_key"]),
+    # position is part of the key: 37 contracts list the same firm twice, and
+    # without it the merge fans out and compares arbitrarily paired rows.
+    "pairs":      ("data/processed/contract_contractor.csv",
+                   "data/processed/contract_contractor_prep.csv",
+                   ["contractId", "contractor_key", "position"]),
 }
 
 # Prep and pandas round and sum in different orders, so floats are compared
