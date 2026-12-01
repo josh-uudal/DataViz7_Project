@@ -4,6 +4,9 @@
 data/raw/dpwh_transparency_data.csv
 data/raw/dpwh_transparency_data.parquet
 
+# Dissolved province layer: 202 MB, rebuilt in ~50s by build_geocoded_contracts.py
+data/processed/provinces_dissolved.gpkg
+
 # Shapefile archive (git-lfs in its home repo; download from the web interface)
 data/raw/*.shp.zip
 data/raw/*.shp
@@ -17,9 +20,14 @@ scripts/_*
 *.tmp
 
 # Tableau
+# .twb is XML and diffs; .twbx packages the data extract and can be hundreds of
+# MB, so save the dashboard as .twb. Flow .tfl files ARE committed (see
+# .gitattributes) even though they are zip archives — they are the Prep
+# deliverable. Note they embed absolute paths and need re-pointing on clone.
 *.hyper
 *.tde
 *.twbr
+*.twbx
 Book*.twb
 
 # Python
@@ -35,3 +43,23 @@ venv/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Decision log kept local
+docs/
+
+# The simplified province layer IS committed (1.3 MB): rebuilding it needs the
+# 301 MB shapefile zip, which is not in the repo, so ignoring it would leave a
+# fresh clone unable to build the dashboard. Only the redundant GeoJSON copy
+# is ignored — the shapefile is what Tableau connects to.
+data/processed/provinces_simplified.geojson
+# Large processed outputs: shared via cloud storage, not the repo (2026-12-01).
+# The small processed files already tracked above stay in git.
+data/processed/contract_attributes*.csv
+data/processed/contract_contractor*.csv
+data/processed/contractor_lookup*.csv
+data/processed/contracts_sas*.csv
+data/processed/province_corr_long.csv
+
+
+# Local safety copies of workbooks
+dashboard/*_backup.twb
