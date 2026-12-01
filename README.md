@@ -14,7 +14,7 @@ population rather than need.
 
 | What | Where |
 |---|---|
-| Interactive dashboard (graded) | **Tableau Public:** _add link before submission_ |
+| Interactive dashboard | <https://public.tableau.com/app/profile/joshua.uriel.udal/viz/dpwh_allocation_presentation_2026-12-1/Forthepublic?fbclid=IwY2xjawV7qZRleHRuA2FlbQIxMABwZG9mAWJyaWQRMUJlbmZLMnlobktLSzdka0lzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfKnfy9acAYuKLEvUqeIOuNzhHrkJqcWvAz_N-7m_Twdc0US-CWLHIuPTuICg_aem_LWd1A0YT-eO6A9jDQy4LtA/> |
 | Supplementary contract map | <https://dpwh-site-map.pages.dev/> (separate project) |
 | Raw contracts extract | [Google Drive](https://drive.google.com/drive/folders/1-uXqOPcLLkkRWPgIwn9ItiZhAHLL-Pdy?usp=sharing) |
 | Large processed datasets | _add cloud link before submission_ |
