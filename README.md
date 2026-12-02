@@ -14,11 +14,11 @@ population rather than need.
 
 | What | Where |
 |---|---|
-| Interactive dashboard (graded) | **Tableau Public:** _add link before submission_ |
+| Interactive dashboard (graded) | **[Tableau Public](https://public.tableau.com/app/profile/joshua.uriel.udal/viz/dpwh_allocation_presentation_2026-12-1/Forthepublic)** |
 | Supplementary contract map | <https://dpwh-site-map.pages.dev/> (separate project) |
 | Raw contracts extract | [Google Drive](https://drive.google.com/drive/folders/1-uXqOPcLLkkRWPgIwn9ItiZhAHLL-Pdy?usp=sharing) |
-| Large processed datasets | _add cloud link before submission_ |
-| Packaged workbook (`.twbx`, opens with data included) | _add cloud link before submission_ |
+| Large processed datasets (`dpwh_processed_data.zip`) | [Google Drive](https://drive.google.com/drive/folders/1kb3onHK-K1XBhfsukhxwr45d6bAPmbIZ?usp=sharing); extract at the repo root |
+| Packaged workbook (`.twbx`, opens with data included) | [Google Drive](https://drive.google.com/drive/folders/1kb3onHK-K1XBhfsukhxwr45d6bAPmbIZ?usp=sharing) |
 
 ## Layout
 
@@ -116,8 +116,9 @@ Three rules the folder names enforce:
    into `data/raw/`. Do **not** `git clone` that repo: it uses git-lfs and
    pulls over 3 GB. The zip holds two shapefiles; the scripts pick the right
    one by name.
-5. Either rebuild `data/processed/` (next section) or download the processed
-   files from the cloud link and put them in `data/processed/`.
+5. Either rebuild `data/processed/` (next section) or download
+   `dpwh_processed_data.zip` from the Drive link and extract it at the repo
+   root. Its paths start at `data/processed/`, so every file lands in place.
 
 ## Rebuild
 
